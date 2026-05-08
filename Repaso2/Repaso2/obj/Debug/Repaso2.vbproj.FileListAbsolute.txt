@@ -1,0 +1,12 @@
+C:\IKER 24543\Repaso2\Repaso2\bin\Debug\Repaso2.exe.config
+C:\IKER 24543\Repaso2\Repaso2\bin\Debug\Repaso2.exe
+C:\IKER 24543\Repaso2\Repaso2\bin\Debug\Repaso2.pdb
+C:\IKER 24543\Repaso2\Repaso2\bin\Debug\Repaso2.xml
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.vbprojAssemblyReference.cache
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.Form1.resources
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.Resources.resources
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.vbproj.GenerateResource.cache
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.vbproj.CoreCompileInputs.cache
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.exe
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.xml
+C:\IKER 24543\Repaso2\Repaso2\obj\Debug\Repaso2.pdb
